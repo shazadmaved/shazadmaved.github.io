@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+<script crossorigin="anonymous" referrerpolicy="no-referrer" src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#DC2626',
+                        dark: '#1F2937',
+                    }
+                }
+            }
+        }
+    </script>
+<link href="assets/css/styles.css" rel="stylesheet"/><title>Location</title></head>
+<body class="font-sans bg-white">
+  <div data-include="partials/header.html"></div>
+
+  <main class="pt-24">
+    <section class="py-24 bg-gray-50" id="location">
+<div class="container mx-auto px-6">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full font-semibold text-sm mb-4">Visit Us</div>
+<h2 class="text-5xl font-bold text-dark mb-6">Our Location</h2>
+<p class="text-gray-600 text-lg">Conveniently located to serve you better</p>
+</div>
+<div class="grid md:grid-cols-2 gap-12 items-start">
+<div class="space-y-8" id="location-info">
+<div class="bg-white rounded-xl p-8 shadow-lg">
+<div class="flex items-start space-x-4">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+<i class="fa-solid fa-location-dot text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-bold text-dark mb-2">Address</h3>
+<p class="text-gray-600">1234 Broad Street<br/>Springfield, IL 62701</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl p-8 shadow-lg">
+<div class="flex items-start space-x-4">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+<i class="fa-solid fa-phone text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-bold text-dark mb-2">Phone</h3>
+<p class="text-gray-600">(555) 123-4567</p>
+<p class="text-gray-500 text-sm mt-1">Call us for immediate assistance</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl p-8 shadow-lg">
+<div class="flex items-start space-x-4">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+<i class="fa-solid fa-clock text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-bold text-dark mb-3">Business Hours</h3>
+<div class="space-y-2 text-gray-600">
+<div class="flex justify-between">
+<span class="font-medium">Monday - Friday:</span>
+<span>8:00 AM - 6:00 PM</span>
+</div>
+<div class="flex justify-between">
+<span class="font-medium">Saturday:</span>
+<span>9:00 AM - 4:00 PM</span>
+</div>
+<div class="flex justify-between">
+<span class="font-medium">Sunday:</span>
+<span class="text-primary">Closed</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl p-8 shadow-lg">
+<div class="flex items-start space-x-4">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+<i class="fa-solid fa-envelope text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-bold text-dark mb-2">Email</h3>
+<p class="text-gray-600">info@broadstautorepair.com</p>
+<p class="text-gray-500 text-sm mt-1">We'll respond within 24 hours</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[600px] rounded-xl overflow-hidden shadow-xl" id="map-container">
+<img alt="google maps style location map showing auto repair shop with parking lot, street view, clean modern interface" class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/6745e936be-d8732117dbed0eb45a6e.png"/>
+</div>
+</div>
+</div>
+</section>
+  </main>
+
+  <div data-include="partials/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

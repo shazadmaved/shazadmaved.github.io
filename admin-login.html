@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+<script crossorigin="anonymous" referrerpolicy="no-referrer" src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#DC2626',
+                        dark: '#1F2937',
+                    }
+                }
+            }
+        }
+    </script>
+<link href="assets/css/styles.css" rel="stylesheet"/><title>Admin Login</title></head>
+<body class="font-sans bg-white">
+  <div data-include="partials/header.html"></div>
+
+  <main class="pt-24">
+    <section class="py-24 bg-white" id="admin-login">
+<div class="container mx-auto px-6">
+<div class="max-w-md mx-auto">
+<div class="text-center mb-8">
+<div class="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-4">
+<i class="fa-solid fa-user-shield text-primary text-2xl"></i>
+</div>
+<h2 class="text-3xl font-bold text-dark mb-2">Admin Login</h2>
+<p class="text-gray-600">Access the appointment management dashboard</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8 shadow-xl" id="admin-login-form">
+<form class="space-y-6">
+<div>
+<label class="block text-gray-700 font-semibold mb-2">Username</label>
+<div class="relative">
+<input class="w-full px-4 py-3 pl-12 rounded-lg border border-gray-300 focus:outline-none focus:border-primary" placeholder="Enter username" type="text"/>
+<i class="fa-solid fa-user absolute left-4 top-4 text-gray-400"></i>
+</div>
+</div>
+<div>
+<label class="block text-gray-700 font-semibold mb-2">Password</label>
+<div class="relative">
+<input class="w-full px-4 py-3 pl-12 rounded-lg border border-gray-300 focus:outline-none focus:border-primary" placeholder="Enter password" type="password"/>
+<i class="fa-solid fa-lock absolute left-4 top-4 text-gray-400"></i>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<label class="flex items-center">
+<input class="w-4 h-4 text-primary border-gray-300 rounded focus:ring-primary" type="checkbox"/>
+<span class="ml-2 text-gray-600 text-sm">Remember me</span>
+</label>
+<a class="text-primary text-sm hover:underline" href="index.html">Forgot password?</a>
+</div>
+<button class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-red-700 transition" type="submit">
+                        Sign In
+                    </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+  </main>
+
+  <div data-include="partials/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

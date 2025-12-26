@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+<script crossorigin="anonymous" referrerpolicy="no-referrer" src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#DC2626',
+                        dark: '#1F2937',
+                    }
+                }
+            }
+        }
+    </script>
+<link href="assets/css/styles.css" rel="stylesheet"/><title>Contact</title></head>
+<body class="font-sans bg-white">
+  <div data-include="partials/header.html"></div>
+
+  <main class="pt-24">
+    
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h1 class="text-4xl font-bold text-dark mb-4">Contact</h1>
+    <p class="text-gray-600 mb-8">Reach us using the details below. You can also use the appointment page to request a callback.</p>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white border rounded-2xl p-6 shadow-sm">
+        <h2 class="text-xl font-semibold text-dark mb-3">Get in touch</h2>
+        <ul class="space-y-2 text-gray-700">
+          <li><i class="fa-solid fa-phone text-primary mr-2"></i><span>(See footer for phone)</span></li>
+          <li><i class="fa-solid fa-envelope text-primary mr-2"></i><span>(See footer for email)</span></li>
+          <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><span>(See footer for address)</span></li>
+        </ul>
+        <div class="mt-6">
+          <a href="appointment.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-primary text-white font-semibold hover:opacity-95">
+            <i class="fa-solid fa-calendar-check"></i> Book Appointment
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white border rounded-2xl p-6 shadow-sm">
+        <h2 class="text-xl font-semibold text-dark mb-3">Quick links</h2>
+        <div class="flex flex-wrap gap-3">
+          <a class="px-4 py-2 rounded-xl border hover:bg-gray-50" href="services.html">Services</a>
+          <a class="px-4 py-2 rounded-xl border hover:bg-gray-50" href="location.html">Location</a>
+          <a class="px-4 py-2 rounded-xl border hover:bg-gray-50" href="about.html">Our Story</a>
+        </div>
+        <p class="text-gray-600 mt-6">Tip: If you’re on mobile, open the Location page for directions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <div data-include="partials/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
